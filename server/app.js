@@ -25,6 +25,16 @@ app.use(
 app.use(express.json({ limit: '1mb' }));
 app.use(cookieParser());
 
+
+app.get('/', (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: 'Welcome to Celestia API',
+    documentation: 'Celestia API is running successfully'
+  });
+});
+
+
 app.get('/api/health', (_req, res) => {
   res.status(200).json({
     success: true,
