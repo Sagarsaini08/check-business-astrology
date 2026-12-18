@@ -1,0 +1,55 @@
+:root {
+  /* Cosmic Navy & Midnight Palette */
+  --bg-void: #050814;
+  --bg-navy: #0a1026;
+  --bg-midnight: #111a3a;
+  --bg-surface: #141e42;
+  --bg-glass: rgba(13, 20, 47, 0.72);
+  --bg-glass-strong: rgba(16, 24, 56, 0.88);
+  --bg-glass-light: rgba(24, 34, 74, 0.45);
+
+  /* Gold & Champagne Accents */
+  --champagne: #f5ebd6;
+  --gold-300: #f3e5ab;
+  --gold-400: #e5c46b;
+  --gold-500: #d4af37;
+  --gold-600: #a88622;
+  --gold-glow: rgba(212, 175, 55, 0.28);
+
+  /* Typography Colors */
+  --text-primary: #f7f3ea;
+  --text-secondary: #bec7df;
+  --text-muted: #8490b0;
+  --text-dark: #090e21;
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-gold: rgba(212, 175, 55, 0.26);
+  --border-gold-hover: rgba(229, 196, 107, 0.58);
+
+  /* Semantic Status */
+  --success: #5cd6a9;
+  --warning: #f0b865;
+  --danger: #f27987;
+  --danger-bg: rgba(242, 121, 135, 0.12);
+
+  /* Typography Families */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, monospace;
+
+  /* Spacing & Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 30px;
+  --container-max: 1180px;
+  --reading-max: 820px;
+
+  /* Shadows */
+  --shadow-card: 0 24px 60px rgba(3, 5, 14, 0.65);
+  --shadow-gold: 0 10px 35px rgba(212, 175, 55, 0.18);
+
+  /* Transitions */
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+}

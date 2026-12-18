@@ -1,0 +1,66 @@
+.celestial-bg-root {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 0%, #131c42 0%, #080d22 52%, #040712 100%);
+}
+
+.celestial-nebula {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(110px);
+  opacity: 0.45;
+}
+
+.celestial-nebula-top {
+  width: 680px;
+  height: 680px;
+  top: -240px;
+  right: -120px;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.16), rgba(32, 48, 114, 0.25), transparent 70%);
+  animation: pulseAura 14s ease-in-out infinite;
+}
+
+.celestial-nebula-bottom {
+  width: 720px;
+  height: 720px;
+  bottom: -280px;
+  left: -180px;
+  background: radial-gradient(circle, rgba(72, 102, 204, 0.18), rgba(212, 175, 55, 0.08), transparent 70%);
+  animation: pulseAura 18s ease-in-out infinite reverse;
+}
+
+.celestial-stars {
+  position: absolute;
+  inset: 0;
+}
+
+.celestial-star {
+  position: absolute;
+  border-radius: 50%;
+  background: #f6ebc8;
+  box-shadow: 0 0 8px rgba(243, 229, 171, 0.7);
+  animation: twinkleStar infinite ease-in-out;
+}
+
+@keyframes twinkleStar {
+  0%,
+  100% {
+    opacity: 0.22;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.25);
+  }
+}
+
+.celestial-constellation-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.85;
+}
